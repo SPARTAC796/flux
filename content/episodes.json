@@ -5,8 +5,16 @@
       "title": "Elementary Lessons",
       "synopsis": "Primer arco de FLUX. Su protagonista es Derlan Simus.",
       "episodes": [
-        { "id": "ep01", "title": "¡Bienvenidos a Elementalia!", "file": "content/episodes/elementary-lessons/ep01.md" },
-        { "id": "ep02", "title": "", "file": "content/episodes/elementary-lessons/ep02.md" }
+        {
+          "id": "ep01",
+          "title": "¡Bienvenidos a Elementalia!",
+          "file": "content/episodes/elementary-lessons/ep01.md"
+        },
+        {
+          "id": "ep02",
+          "title": "Sándwiches",
+          "file": "content/episodes/elementary-lessons/ep02.md"
+        }
       ]
     }
   ]
