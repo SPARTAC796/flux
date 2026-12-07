@@ -3,12 +3,34 @@
     "synopsis": "Derlan Simus es un joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan por completo su comprensión. Ocurre en Elementalia, la civilización que sostiene la estabilidad del universo mediante el Flujo."
   },
   "characters": {
-    "intro": "Presentaciones sin spoilers. Añade personajes copiando un bloque de la lista.",
-    "list": [
-      { "name": "Derlan Simus", "role": "Protagonista", "image": "Derlan.png", "bio": "Joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan su comprensión." },
-      { "name": "[Nombre pendiente]", "role": "", "image": "Derlan.png", "bio": "[Descripción pendiente]", "placeholder": true }
-    ]
-  },
+  "intro": "Conoce a los personajes de FLUX.",
+  "list": [
+    {
+      "name": "Derlan Simus",
+      "role": "Protagonista",
+      "image": "Derlan.png",
+      "bio": "Joven sarcástico e impulsivo."
+    },
+    {
+      "name": "Korain",
+      "role": "Elemental",
+      "image": "Korain.png",
+      "bio": ""
+    },
+    {
+      "name": "Mr. Loop",
+      "role": "",
+      "image": "Mr_Loop.png",
+      "bio": ""
+    },
+    {
+      "name": "Little Lancelot",
+      "role": "",
+      "image": "Little_Lancelot.png",
+      "bio": ""
+    }
+  ]
+},
   "universe": {
     "intro": "Información sobre Elementalia que se ampliará progresivamente.",
     "sections": [
