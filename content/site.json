@@ -2,32 +2,38 @@
   "home": {
     "synopsis": "Derlan Simus es un joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan por completo su comprensión. Ocurre en Elementalia, la civilización que sostiene la estabilidad del universo mediante el Flujo."
   },
-  "characters": {
-  "intro": "Conoce a los personajes de FLUX.",
+"characters": {
+  "intro": "Conoce a los personajes que forman parte del universo de FLUX.",
   "list": [
     {
       "name": "Derlan Simus",
-      "role": "Protagonista",
+      "role": "Protagonista · Renegado",
       "image": "Derlan.png",
-      "bio": "Joven sarcástico e impulsivo."
+      "bio": "Un joven sarcástico, impulsivo y despreocupado que parece encontrar una oportunidad para bromear incluso en las situaciones menos apropiadas. A diferencia de muchos habitantes de Elementalia, Derlan no siente un particular interés por el equilibrio universal ni por las responsabilidades que la sociedad le impone. Su vida da un giro inesperado tras un accidente laboral que lo involucra en acontecimientos que superan completamente su comprensión."
     },
     {
       "name": "Korain",
-      "role": "Elemental",
+      "role": "Elemental de Fuego",
       "image": "Korain.png",
-      "bio": ""
+      "bio": "Una joven Elemental de personalidad extrovertida, atrevida y desenvuelta. A pesar de pertenecer a uno de los sectores más privilegiados e importantes de Elementalia, Korain parece disfrutar de una vida alejada de las formalidades y expectativas asociadas a su condición. Su actitud relajada contrasta con las enormes responsabilidades que recaen sobre los Elementales."
     },
     {
       "name": "Mr. Loop",
-      "role": "",
+      "role": "Misterioso investigador",
       "image": "Mr_Loop.png",
-      "bio": ""
+      "bio": "Un excéntrico individuo que oculta su rostro detrás de una peculiar máscara bicolor. Posee una personalidad teatral, impredecible y considerablemente extravagante, acompañada de una particular fascinación por la literatura y el teatro. Sus métodos poco convencionales y su peculiar sentido del humor dificultan distinguir cuándo está hablando en serio. Parece poseer conocimientos sobre Elementalia que escapan a la comprensión de sus habitantes."
     },
     {
       "name": "Little Lancelot",
-      "role": "",
+      "role": "Criatura de origen desconocido",
       "image": "Little_Lancelot.png",
-      "bio": ""
+      "bio": "Una pequeña y peculiar criatura de apariencia mineral que levita constantemente y porta una diminuta espada de madera. Alegre, adorable y aparentemente inofensivo, Little Lancelot recuerda más a un juguete que a un ser vivo. Poco se conoce acerca de su verdadera naturaleza, su procedencia o las capacidades que esconde detrás de su encantadora apariencia."
+    },
+    {
+      "name": "Little Lancelot",
+      "role": "Forma de caballero",
+      "image": "Little_Lancelot_caballero.png",
+      "bio": "Una imponente transformación de Little Lancelot que contrasta radicalmente con su pequeña apariencia habitual. Adopta la figura de un caballero cubierto por una enorme armadura de aspecto mineral, acompañado de una montura de características similares. Las circunstancias de esta transformación y el verdadero alcance de sus capacidades permanecen envueltos en misterio."
     }
   ]
 },
