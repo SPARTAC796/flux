@@ -6,7 +6,7 @@
     "intro": "Presentaciones sin spoilers. Añade personajes copiando un bloque de la lista.",
     "list": [
       { "name": "Derlan Simus", "role": "Protagonista", "image": "", "bio": "Joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan su comprensión." },
-      { "name": "[Nombre pendiente]", "role": "", "image": "", "bio": "[Descripción pendiente]", "placeholder": true }
+      { "name": "[Nombre pendiente]", "role": "", "image": "Derlan.png", "bio": "[Descripción pendiente]", "placeholder": true }
     ]
   },
   "universe": {
