@@ -1,0 +1,36 @@
+{
+  "home": {
+    "synopsis": "Derlan Simus es un joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan por completo su comprensión. Ocurre en Elementalia, la civilización que sostiene la estabilidad del universo mediante el Flujo."
+  },
+  "characters": {
+    "intro": "Presentaciones sin spoilers. Añade personajes copiando un bloque de la lista.",
+    "list": [
+      { "name": "Derlan Simus", "role": "Protagonista", "image": "", "bio": "Joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan su comprensión." },
+      { "name": "[Nombre pendiente]", "role": "", "image": "", "bio": "[Descripción pendiente]", "placeholder": true }
+    ]
+  },
+  "universe": {
+    "intro": "Información sobre Elementalia que se ampliará progresivamente.",
+    "sections": [
+      { "title": "Elementalia", "text": "Civilización futurista y altamente industrializada." },
+      { "title": "El Flujo", "text": "Sustancia cuya producción, refinamiento y distribución mantiene la estabilidad del universo. Es la principal responsabilidad de Elementalia." },
+      { "title": "Sociedad", "text": "[Pendiente de redactar]", "placeholder": true },
+      { "title": "Tecnología", "text": "[Pendiente de redactar]", "placeholder": true },
+      { "title": "Historia", "text": "[Pendiente de redactar]", "placeholder": true }
+    ]
+  },
+  "community": {
+    "intro": "Todo FLUX se puede leer sin unirte a nada. Estos espacios son solo para quien quiera conversar.",
+    "discord": "#",
+    "socials": [ { "name": "[Red social 1]", "url": "#" }, { "name": "[Red social 2]", "url": "#" } ],
+    "collab": "[Aquí irán las formas de colaborar con el proyecto]",
+    "collab_placeholder": true
+  },
+  "about": {
+    "sections": [
+      { "title": "El autor", "text": "FLUX es una obra original escrita por SPARTAC. [Añade aquí tu presentación]", "placeholder": false },
+      { "title": "Objetivos", "text": "Que cualquier persona pueda leer FLUX gratis, sin registrarse, sin descargar aplicaciones y sin unirse a Discord. [Añade más objetivos]" },
+      { "title": "Estado actual", "text": "Arco 1, Elementary Lessons, en publicación. La historia está escrita en formato de guion." }
+    ]
+  }
+}
