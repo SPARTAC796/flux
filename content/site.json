@@ -78,11 +78,11 @@
     }
   ]
 },
-  "community": {
-    "intro": "Todo FLUX se puede leer sin unirte a nada. Estos espacios son solo para quien quiera conversar.",
+   "community": {
+    "intro": "FLUX es una obra de acceso gratuito. No necesitas registrarte ni unirte a ningún servidor para disfrutar de la historia. Sin embargo, si deseas conversar sobre el universo de Elementalia, compartir teorías o conocer a otros lectores, puedes formar parte de nuestra comunidad oficial.",
     "discord": "https://discord.gg/a8fup5fCVy",
-    "collab": "Puedes colaborar como artista, animador, guionista, voz de doblaje y compositor de música (unirse al servidor de Discord para postulaciones)",
-    "collab_placeholder": true
+    "collab": "¿Te gustaría formar parte del desarrollo de FLUX? Actualmente buscamos colaboradores voluntarios en distintas áreas: ilustración, animación, escritura de guiones, actuación de voz y composición musical. Si estás interesado en contribuir al proyecto, puedes unirte al servidor oficial de Discord para conocer el proceso de postulación.",
+    "collab_placeholder": false
   },
   "about": {
     "sections": [
