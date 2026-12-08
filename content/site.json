@@ -37,16 +37,47 @@
     }
   ]
 },
-  "universe": {
-    "intro": "Información sobre Elementalia que se ampliará progresivamente.",
-    "sections": [
-      { "title": "Elementalia", "text": "Civilización futurista y altamente industrializada." },
-      { "title": "El Flujo", "text": "Sustancia cuya producción, refinamiento y distribución mantiene la estabilidad del universo. Es la principal responsabilidad de Elementalia." },
-      { "title": "Sociedad", "text": "", "placeholder": true },
-      { "title": "Tecnología", "text": "[Pendiente de redactar]", "placeholder": true },
-      { "title": "Historia", "text": "[Pendiente de redactar]", "placeholder": true }
-    ]
-  },
+"universe": {
+  "intro": "Adéntrate en el universo de FLUX. Descubre una civilización cuya existencia está estrechamente ligada a la estabilidad del cosmos, sus avances científicos, su organización social y la sustancia sobre la cual se ha construido su historia.",
+  "sections": [
+    {
+      "title": "Elementalia",
+      "text": "Elementalia es una civilización altamente desarrollada cuya principal responsabilidad consiste en preservar la estabilidad del universo mediante la producción, refinamiento y distribución del Flujo. A lo largo de su extensa historia, sus habitantes han construido enormes complejos industriales, ciudades de dimensiones colosales y una infraestructura energética que se extiende mucho más allá de su propio planeta. Su desarrollo científico y tecnológico le ha permitido abastecer regiones extremadamente distantes del cosmos. Gran parte de su economía, organización política y estructura social gira alrededor de esta responsabilidad. Sin embargo, detrás de sus impresionantes avances tecnológicos existe una sociedad con diferencias económicas, conflictos de intereses y una compleja administración burocrática."
+    },
+    {
+      "title": "El Flujo",
+      "text": "El Flujo es una sustancia de origen biológico capaz de almacenar cantidades extraordinarias de energía. Constituye el recurso más importante de Elementalia y el fundamento de prácticamente toda su infraestructura energética. A diferencia de una fuente de energía convencional, el Flujo posee propiedades físicas excepcionales que permiten su almacenamiento, refinamiento y aprovechamiento a gran escala. Una vez procesado, puede utilizarse para suministrar energía a estrellas, contribuir a la estabilidad de sistemas planetarios y alimentar la tecnología de Elementalia. Su producción depende de organismos capaces de generarlo naturalmente, lo que convierte a dichas criaturas en elementos indispensables para el funcionamiento de la civilización."
+    },
+    {
+      "title": "Sociedad",
+      "text": "La sociedad de Elementalia se encuentra organizada en cuatro grandes grupos: Elementales, Aprendices, Recipientes y Renegados. Estas categorías influyen en las oportunidades laborales, las responsabilidades y la posición social de sus habitantes. Los Elementales ocupan un lugar especialmente importante debido a su capacidad de producir Flujo. Los Renegados, por su parte, carecen de producción interna de esta sustancia y desempeñan distintos trabajos dentro de la civilización. Aunque todos los habitantes contribuyen directa o indirectamente al equilibrio universal, las condiciones laborales y económicas pueden variar considerablemente entre individuos. La contribución al mantenimiento del cosmos constituye uno de los principales ideales promovidos por las instituciones de Elementalia."
+    },
+    {
+      "title": "Tecnología",
+      "text": "La tecnología de Elementalia es el resultado de un prolongado desarrollo científico e industrial. Sus instalaciones cuentan con complejos sistemas de recolección, transformación, refinamiento y distribución energética. Entre sus tecnologías más representativas se encuentran los Anillos de Flujo, enormes conductos circulares en cuyo interior la sustancia es acelerada para incrementar su contenido energético. Elementalia también posee sistemas de transporte, dispositivos electrónicos, interfaces holográficas y maquinaria especializada en el procesamiento del Flujo. Buena parte de estos avances está orientada tanto a satisfacer las necesidades de sus habitantes como a garantizar el abastecimiento energético de las regiones del universo bajo su administración."
+    },
+    {
+      "title": "Historia",
+      "text": "La historia de Elementalia está marcada por un acontecimiento conocido como el Sacrificio Primigenio, a partir del cual comenzó a desarrollarse la civilización que conocemos en la actualidad. Durante sus primeras etapas, los Elementales aprovechaban el Flujo mediante procedimientos rudimentarios y únicamente podían abastecer una porción extremadamente pequeña del universo. Con el paso del tiempo, numerosas generaciones de investigadores desarrollaron métodos más eficientes para comprender, almacenar, refinar y aprovechar esta sustancia. Estos descubrimientos permitieron una expansión industrial sin precedentes y dieron origen a la infraestructura cosmológica contemporánea. La historia científica de Elementalia se encuentra documentada en numerosas investigaciones, algunas de las cuales forman parte del compendio conocido como La Biblia del Flujo."
+    },
+    {
+      "title": "Los Elementales",
+      "text": "Los Elementales son seres cuya existencia desempeña un papel fundamental dentro del funcionamiento de Elementalia. Poseen la capacidad biológica de producir Flujo, una sustancia que circula por su organismo mediante estructuras conocidas como vasos de Flujo. Se distinguen por sus particulares características físicas y se clasifican en cuatro grupos asociados al fuego, el agua, la tierra y el aire. Debido a la importancia de su producción energética, las instalaciones industriales procuran garantizar su bienestar durante las jornadas laborales. Para ello existen trabajadores denominados Auxiliares Elementales, encargados del mantenimiento de sus áreas de trabajo y de atender sus necesidades. Se estima que un Elemental sometido a condiciones de estrés puede experimentar una reducción aproximada del 35 % en su expulsión de Fúlmina."
+    },
+    {
+      "title": "La Fúlmina",
+      "text": "La Fúlmina es la forma gaseosa mediante la cual los Elementales expulsan habitualmente el Flujo contenido en sus organismos. Se manifiesta como una nube densa cuya manipulación resulta considerablemente más complicada que la del Flujo en estado líquido. Debido a su inestabilidad y a las dificultades que presenta para su aprovechamiento energético, las instalaciones industriales disponen de sistemas especializados para recolectarla y transformarla nuevamente en Flujo. Algunos individuos poseen características genéticas o han desarrollado habilidades mediante entrenamiento que les permiten expulsar directamente la sustancia en su estado líquido, sin necesidad de recurrir a la Fúlmina."
+    },
+    {
+      "title": "Los distritos",
+      "text": "Elementalia se encuentra dividida en diferentes distritos que presentan características arquitectónicas, sociales y culturales particulares. Entre ellos se encuentra el Distrito Estrato, caracterizado por sus enormes estructuras de piedra, formas geométricas, conductos metálicos y zonas urbanas subterráneas. También existen otros distritos, como Chispa y Gota. A pesar de formar parte de una misma civilización, las distintas regiones presentan diferencias en sus condiciones de vida, actividades económicas y espacios de convivencia. Sus calles albergan establecimientos comerciales, zonas residenciales, instalaciones industriales y lugares de entretenimiento que permiten conocer una faceta de Elementalia alejada de sus grandes fábricas."
+    },
+    {
+      "title": "La administración elemental",
+      "text": "La organización política de Elementalia se encuentra centralizada bajo una administración común, cuya máxima autoridad corresponde a la Junta Elemental. Esta institución está integrada por representantes de los cuatro grupos elementales y se encarga de supervisar el funcionamiento de la civilización, gestionar sus recursos y garantizar el cumplimiento de sus responsabilidades. La administración debe coordinar una infraestructura de dimensiones extraordinarias, establecer regulaciones laborales y mantener el suministro energético de las regiones bajo su responsabilidad. La magnitud de estas obligaciones ha dado lugar a un complejo sistema burocrático que interviene en numerosos aspectos de la vida cotidiana de sus habitantes."
+    }
+  ]
+},
   "community": {
     "intro": "Todo FLUX se puede leer sin unirte a nada. Estos espacios son solo para quien quiera conversar.",
     "discord": "#",
