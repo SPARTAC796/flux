@@ -80,16 +80,32 @@
 },
   "community": {
     "intro": "Todo FLUX se puede leer sin unirte a nada. Estos espacios son solo para quien quiera conversar.",
-    "discord": "#",
-    "socials": [ { "name": "[Red social 1]", "url": "#" }, { "name": "[Red social 2]", "url": "#" } ],
-    "collab": "[Aquí irán las formas de colaborar con el proyecto]",
+    "discord": "https://discord.gg/a8fup5fCVy",
+    "collab": "Puedes colaborar como artista, animador, guionista, voz de doblaje y compositor de música (unirse al servidor de Discord para postulaciones)",
     "collab_placeholder": true
   },
   "about": {
     "sections": [
-      { "title": "El autor", "text": "FLUX es una obra original escrita por SPARTAC. [Añade aquí tu presentación]", "placeholder": false },
-      { "title": "Objetivos", "text": "Que cualquier persona pueda leer FLUX gratis, sin registrarse, sin descargar aplicaciones y sin unirse a Discord. [Añade más objetivos]" },
-      { "title": "Estado actual", "text": "Arco 1, Elementary Lessons, en publicación. La historia está escrita en formato de guion." }
+      {
+        "title": "El autor",
+        "text": "FLUX es una obra original creada y escrita por SPARTAC, un escritor independiente apasionado por la creación de historias, personajes y universos ficticios. El proyecto nace del interés por combinar la ciencia ficción, la fantasía, la comedia y la crítica social dentro de un universo con identidad propia. Actualmente, su autor se encuentra desarrollando tanto la historia principal como los fundamentos científicos, históricos y sociales de Elementalia.",
+        "placeholder": false
+      },
+      {
+        "title": "Objetivos",
+        "text": "El principal objetivo de FLUX es contar una historia original y construir un universo que pueda ser explorado más allá de su trama principal. Se busca que cualquier persona pueda disfrutar de la obra de manera completamente gratuita, sin necesidad de registrarse, descargar aplicaciones o unirse a Discord. A largo plazo, se aspira a reunir una comunidad interesada en el proyecto y encontrar colaboradores que puedan contribuir a su adaptación visual mediante ilustraciones, animación y otros medios artísticos.",
+        "placeholder": false
+      },
+      {
+        "title": "Estado actual",
+        "text": "FLUX se encuentra actualmente en desarrollo y publicación de su primer arco, Elementary Lessons. La historia está escrita en formato de guion, originalmente concebido para una futura adaptación animada. Paralelamente, se está desarrollando La Biblia del Flujo, un compendio de investigaciones científicas ficticias que busca explicar los fundamentos físicos, biológicos y tecnológicos del universo de Elementalia. Tanto la historia como el contenido de esta página serán ampliados conforme avance el proyecto.",
+        "placeholder": false
+      },
+      {
+        "title": "Derechos de autor",
+        "text": "© 2026 SPARTAC — FLUX. Todos los derechos reservados. FLUX es una obra original de SPARTAC. Sus guiones, ilustraciones, diseños de personajes y demás contenidos creativos originales están protegidos por las leyes de propiedad intelectual aplicables. Su publicación gratuita no implica la cesión de sus derechos de autor. Queda prohibida su reproducción, distribución, adaptación o explotación sin autorización expresa del titular, salvo las excepciones previstas por la ley.",
+        "placeholder": false
+      }
     ]
   }
 }
