@@ -34,6 +34,12 @@
       "role": "Forma de caballero",
       "image": "Little_Lancelot_caballero.png",
       "bio": "Una imponente transformación de Little Lancelot que contrasta radicalmente con su pequeña apariencia habitual. Adopta la figura de un caballero cubierto por una enorme armadura de aspecto mineral, acompañado de una montura de características similares. Las circunstancias de esta transformación y el verdadero alcance de sus capacidades permanecen envueltos en misterio."
+    },
+    {
+      "name" : "Gunther"
+      "role" : "Cazador"
+      "image": "Gunther.png"
+      "bio" : "Gunther es un mercenario de Elementalia caracterizado por su personalidad despreocupada, provocadora y desafiante. A diferencia de la mayoría de los productores de Flujo, posee la capacidad de expulsar esta sustancia directamente en su estado condensado, sin necesidad de convertirla en Fúlmina. Su particular estilo de combate se basa en el uso de contenedores especializados que permiten al Flujo adoptar distintas formas, aprovechando sus propiedades físicas y manteniéndolo aislado del Campo de Energía Latente. De actitud irreverente y enigmática, Gunther mantiene su pasado y sus verdaderas motivaciones bajo un velo de misterio."
     }
   ]
 },
