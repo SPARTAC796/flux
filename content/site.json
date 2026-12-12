@@ -80,22 +80,13 @@
     },
     {
       "title": "La administración elemental",
-      "text": "La organización política de Elementalia se encuentra centralizada bajo una administración común, cuya máxima autoridad corresponde a la Junta Elemental. Esta institución está integrada por representantes de los cuatro grupos elementales y se encarga de supervisar el funcionamiento de la civilización, gestionar sus recursos y garantizar el cumplimiento de sus responsabilidades. La administración debe coordinar una infraestructura de dimensiones extraordinarias, establecer regulaciones laborales y mantener el suministro energético de las regiones bajo su responsabilidad. La magnitud de estas obligaciones ha dado lugar a un complejo sistema burocrático que interviene en numerosos aspectos de la vida cotidiana de sus habitantes."
-    }
-  ]
-},
-  "community": {
-    "intro": "FLUX es una obra de acceso gratuito. No necesitas registrarte ni unirte a ningún servidor para disfrutar de la historia. Si deseas conversar, compartir teorías o conocer a otros lectores, puedes formar parte de nuestra comunidad oficial.",
-    "discord": "https://discord.gg/a8fup5fCVy",
-    "socials": [],
-    "collab": "Actualmente buscamos colaboradores voluntarios en distintas áreas: ilustración, animación, escritura de guiones, actuación de voz y composición musical. Si estás interesado en contribuir al proyecto, puedes unirte al servidor oficial de Discord para conocer el proceso de postulación.",
-    "collab_placeholder": false
-  },
+      "text": "La organización política de Elementalia se encuentra centralizada bajo una administración común, cuya máxima autoridad corresponde a la Junta Elemental. Esta institución está integrada por representantes de los cuatro grupos elementales y se encarga de supervisar el funcionamiento de la civilización, gestionar sus recursos y garantizar el cumplimiento de sus responsabilidades. La administración debe coordinar una infraestructura de dimensiones extraordinarias, establecer regulaciones laborales y mantener el suministro energético de las regiones bajo su responsabilidad. La magnitud de estas obligaciones ha dado lugar a un complejo sistema burocrático que interviene en numerosos aspectos de la vida cotidiana de sus 
   "about": {
     "sections": [
       {
         "title": "El autor",
         "text": "FLUX es una obra original creada y escrita por SPARTAC, un escritor independiente apasionado por la creación de historias, personajes y universos ficticios. El proyecto nace del interés por combinar la ciencia ficción, la fantasía, la comedia y la crítica social dentro de un universo con identidad propia. Actualmente, su autor se encuentra desarrollando tanto la historia principal como los fundamentos científicos, históricos y sociales de Elementalia.",
+        
         "placeholder": false
       },
       {
