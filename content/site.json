@@ -78,9 +78,12 @@
       "title": "Los distritos",
       "text": "Elementalia se encuentra dividida en diferentes distritos que presentan características arquitectónicas, sociales y culturales particulares. Entre ellos se encuentra el Distrito Estrato, caracterizado por sus enormes estructuras de piedra, formas geométricas, conductos metálicos y zonas urbanas subterráneas. También existen otros distritos, como Chispa y Gota. A pesar de formar parte de una misma civilización, las distintas regiones presentan diferencias en sus condiciones de vida, actividades económicas y espacios de convivencia. Sus calles albergan establecimientos comerciales, zonas residenciales, instalaciones industriales y lugares de entretenimiento que permiten conocer una faceta de Elementalia alejada de sus grandes fábricas."
     },
-    {
-      "title": "La administración elemental",
-      "text": "La organización política de Elementalia se encuentra centralizada bajo una administración común, cuya máxima autoridad corresponde a la Junta Elemental. Esta institución está integrada por representantes de los cuatro grupos elementales y se encarga de supervisar el funcionamiento de la civilización, gestionar sus recursos y garantizar el cumplimiento de sus responsabilidades. La administración debe coordinar una infraestructura de dimensiones extraordinarias, establecer regulaciones laborales y mantener el suministro energético de las regiones bajo su responsabilidad. La magnitud de estas obligaciones ha dado lugar a un complejo sistema burocrático que interviene en numerosos aspectos de la vida cotidiana de sus 
+      {
+        "title": "La administración elemental",
+        "text": "La organización política de Elementalia se encuentra centralizada bajo una administración común, cuya máxima autoridad corresponde a la Junta Elemental. Esta institución está integrada por representantes de los cuatro grupos elementales y se encarga de supervisar el funcionamiento de la civilización, gestionar sus recursos y garantizar el cumplimiento de sus responsabilidades. La administración debe coordinar una infraestructura de dimensiones extraordinarias, establecer regulaciones laborales y mantener el suministro energético de las regiones bajo su responsabilidad. La magnitud de estas obligaciones ha dado lugar a un complejo sistema burocrático que interviene en numerosos aspectos de la vida cotidiana de sus habitantes."
+      }
+    ]
+  }, 
   "about": {
     "sections": [
       {
