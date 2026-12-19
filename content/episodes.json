@@ -7,13 +7,18 @@
       "episodes": [
         {
           "id": "ep01",
-          "title": "¡Bienvenidos a Elementalia!",
+          "title": "¡Bienvenidos a Archeon!",
           "file": "content/episodes/elementary-lessons/ep01.md"
         },
         {
           "id": "ep02",
           "title": "Sándwiches",
           "file": "content/episodes/elementary-lessons/ep02.md"
+        },
+        {
+          "id": "ep03",
+          "title": "Un simple error",
+          "status": "draft"
         }
       ]
     }

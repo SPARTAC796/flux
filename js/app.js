@@ -3,49 +3,38 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*(.+?)\*/g,'<i>$1</i>');
 const F=window.__FLUX_FILES__||{};
-const load=async(p,j)=>{const t=p in F?F[p]:await fetch(p).then(r=>{if(!r.ok)throw Error(p);return r.text()});return j?JSON.parse(t):t};
+const load=async(p,j)=>{const t=location.protocol==='file:'&&p in F?F[p]:await fetch(p).then(r=>{if(!r.ok)throw Error(p);return r.text()});return j?JSON.parse(t):t};
 const ls={get(k,d){try{const v=localStorage.getItem('flux:'+k);return v===null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('flux:'+k,JSON.stringify(v))}catch{}}};
 const ph=t=>`<span class="ph">${esc(t)}</span>`;
 const link=(u,t,c='btn')=>u&&u!=='#'?`<a class="${c}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`:`<span class="${c} off">${esc(t)} (enlace pendiente)</span>`;
 const app=$('#app');let SITE,EPS,BIB,cleanup=null;
-const flat=()=>EPS.arcs.flatMap(a=>a.episodes.map(e=>({...e,arc:a})));
+const flat=()=>EPS.arcs.flatMap(a=>a.episodes.filter(e=>e.file&&e.status!=='draft').map(e=>({...e,arc:a})));
 const etitle=e=>e.title||'[Título pendiente]';
 const pct=k=>Math.round((ls.get('pos:'+k,0))*100);
 
+const episodeList=a=>`<ul class="eps editorial-list">${a.episodes.map((e,i)=>{const n=String(i+1).padStart(2,'0'),draft=!e.file||e.status==='draft',label=`<span class="n">${n}</span><span class="episode-name"><small>EPISODIO ${n}</small><strong>${esc(etitle(e))}</strong></span><span class="p">${draft?'EN DESARROLLO':pct(a.id+'/'+e.id)?pct(a.id+'/'+e.id)+'% LEÍDO':'PUBLICADO'}</span><span class="arrow" aria-hidden="true">${draft?'—':'↗'}</span>`;return `<li>${draft?`<div class="episode-draft">${label}</div>`:`<a href="#/leer/${a.id}/${e.id}">${label}</a>`}</li>`}).join('')}</ul>`;
 function home(){
-  const a=EPS.arcs[0],f=flat()[0],last=ls.get('last'),le=last&&flat().find(e=>e.arc.id+'/'+e.id===last);
-  return `<section class="wrap hero"><div class="rise"><h1>FLUX</h1><p class="arc">Arco 1: ${esc(a.title)}</p>
-  <p class="syn">${esc(SITE.home.synopsis)}</p><div class="acts">
-  <a class="btn" href="#/leer/${f.arc.id}/${f.id}">Comenzar a leer</a>
-  ${le&&pct(last)>0&&pct(last)<98?`<a class="btn alt" href="#/leer/${last}">Continuar: ${esc(etitle(le))} (${pct(last)}%)</a>`:''}
-  <a class="btn alt" href="#/historia">Ver catálogo</a></div></div>
-  <svg class="gauge" viewBox="0 0 300 300" role="img" aria-label="Medidor de Flujo (ilustración)"><g fill="none" stroke="#9d9d97">
-  <circle cx="150" cy="150" r="136" stroke-width="1"/><circle cx="150" cy="150" r="118" stroke-width="10" stroke-dasharray="2 8.2" class="spin"/>
-  <circle cx="150" cy="150" r="96" stroke="#35302a" stroke-width="1"/><path d="M52 150a98 98 0 0 1 196 0" stroke="#e8a33d" stroke-width="3" stroke-dasharray="3 7"/>
-  <path d="M150 150L150 62" stroke="#df622a" stroke-width="3" class="needle"/></g><circle cx="150" cy="150" r="8" fill="#e8a33d"/>
-  <text x="150" y="214" fill="#9d9d97" text-anchor="middle" font-family="monospace" font-size="13">FLUJO</text></svg>
-  <div class="spec" style="grid-column:1/-1"><span>Formato: guion</span><span>Lectura gratuita</span><span>Sin registro ni descargas</span></div></section>`;
+ const a=EPS.arcs[0],f=flat()[0],last=ls.get('last'),le=last&&flat().find(e=>e.arc.id+'/'+e.id===last);
+ return `<div class="home"><section class="wrap hero"><div class="hero-copy"><div class="eyebrow"><span class="dot"></span> CIENCIA FICCIÓN FANTÁSTICA <span class="rule"></span> OBRA ORIGINAL</div><h1>FLUX<span>.</span></h1><div class="hero-tagline">El equilibrio universal<br>tiene un precio.</div><p class="syn">${esc(SITE.home.synopsis)}</p><div class="acts"><a class="btn" href="#/leer/${f.arc.id}/${f.id}">Comenzar a leer <span>↗</span></a><a class="btn alt" href="#/universo">Explorar el universo</a>${le&&pct(last)>0&&pct(last)<98?`<a class="continue" href="#/leer/${last}">Continuar lectura · ${pct(last)}%</a>`:''}</div><div class="hero-meta"><span>ARCO 01 / ${esc(a.title.toUpperCase())}</span><span>ACCESO LIBRE</span></div></div><div class="hero-poster"><div class="poster-caption"><span>ARCHEON</span><span>01 / FLUJO</span></div><img src="assets/emblema.webp" class="poster-emblem" alt="Escudo de Archeon"><div class="poster-type">EL EQUILIBRIO<br>ES DE TODOS<span>.</span></div><div class="poster-bottom"><span>CONTRIBUCIÓN AL<br>EQUILIBRIO UNIVERSAL</span><span class="barcode" aria-hidden="true"></span></div></div></section><div class="hazard" aria-hidden="true"></div><section class="wrap directory"><div class="section-head"><div><div class="eyebrow">ARCHEON / DIRECTORIO</div><h2>Explora FLUX</h2></div></div><div class="directory-links">${[['01','historia','Episodios','Elementary Lessons'],['02','personajes','Personajes','Expedientes de ciudadanos'],['03','universo','Universo','Archivo institucional'],['04','biblia','Biblia del Flujo','Investigaciones científicas'],['05','comunidad','Comunidad','Comunicaciones y Discord'],['06','sobre','Sobre FLUX','Información del proyecto']].map(([n,r,t,d])=>`<a href="#/${r}"><span class="directory-no">${n}</span><span><strong>${t}</strong><small>${d}</small></span><span class="arrow" aria-hidden="true">↗</span></a>`).join('')}</div></section></div>`;
 }
-function story(){
-  return `<div class="wrap page"><h2>Historia</h2>`+EPS.arcs.map(a=>`<section class="panel" style="margin:26px 0"><h3>Arco: ${esc(a.title)}</h3><p class="lead">${esc(a.synopsis||'')}</p>
-  <ul class="eps">${a.episodes.map((e,i)=>`<li><a href="#/leer/${a.id}/${e.id}"><span class="n">${String(i+1).padStart(2,'0')}</span><span>${e.title?esc(e.title):ph('[Título pendiente]')}</span><span class="p">${pct(a.id+'/'+e.id)?pct(a.id+'/'+e.id)+'% leído':'sin leer'}</span></a></li>`).join('')}</ul></section>`).join('')+`</div>`;
-}
+function story(){return `<div class="wrap page"><div class="eyebrow">ARCHIVO NARRATIVO / 01</div><h2>Episodios</h2>${EPS.arcs.map(a=>`<section class="catalog"><h3>${esc(a.title)}</h3><p class="lead">${esc(a.synopsis||'')}</p>${episodeList(a)}</section>`).join('')}</div>`;}
 const UP='A-ZÁÉÍÓÚÜÑ';
 function parseScript(md){
-  const L=md.replace(/<!--[\s\S]*?-->/g,'').replace(/\r/g,'').split('\n'),out=[];let title='',dlg=false,m;
-  for(let k=0;k<L.length;k++){const l=L[k].trim();
-    if(!l){dlg=false;continue}
-    if(m=l.match(/^#\s+(.*)/)){title=m[1];continue}
-    if(/^(##\s+|(INT|EXT|INT\.?\/EXT|I\/E)\b[.\s])/i.test(l)){out.push(['scene',l.replace(/^##\s+/,'')]);dlg=false;continue}
-    if(l[0]=='>'||new RegExp('^(CORTE|FUNDIDO|FADE|CUT|DISOLVENCIA|TRANSICI[ÓO]N)\\b[^a-z]*$').test(l)){out.push(['trans',l.replace(/^>\s*/,'')]);dlg=false;continue}
-    if(dlg){out.push([/^[(\[].*[)\]]$/.test(l)?'paren':'dlg',l]);continue}
-    if(m=l.match(/^@(.+?)\s*:\s+(.+)$/)){out.push(['char',m[1]],['dlg',m[2]]);continue}
-    if(l[0]=='@'){out.push(['char',l.slice(1)]);dlg=true;continue}
-    if(m=l.match(new RegExp('^(['+UP+']['+UP+'0-9 .\'’-]{0,30})\\s*(\\([^)]*\\))?\\s*:\\s+(.+)$'))){out.push(['char',m[1]+(m[2]?' '+m[2]:'')],['dlg',m[3]]);continue}
-    if(new RegExp('^['+UP+']['+UP+'0-9 .\'’-]{0,38}(\\s*\\([^)]*\\))?$').test(l)&&(L[k+1]||'').trim()){out.push(['char',l]);dlg=true;continue}
-    out.push([/^\(.*\)$/.test(l)?'paren':'desc',l]);
-  }
-  return{title,out};
+ const L=md.replace(/<!--[^]*?-->/g,'').replace(/\r/g,'').split('\n'),out=[];let title='',dlg=false,m;
+ for(const raw of L){let l=raw.trim().replace(/\\\*/g,'*').replace(/&#x20;|&nbsp;/g,' ').replace(/\\$/,'').trim();if(!l){dlg=false;continue;}
+ if(/^#\s+FLUX$/i.test(l)||/^\*\*FLUX\*\*$/i.test(l)||/^\*\*ARCO\s+\d/i.test(l))continue;
+ if(m=l.match(/^\*\*Episodio\s+\d+:\s*(.*?)\*\*$/i)){title=m[1];continue;}
+ if(m=l.match(/^#\s+(.+)/)){title=m[1];continue;}
+ if(m=l.match(/^\*\*([^*]+?)\*\*\s*:?\s*(.+)$/)){if(m[1].endsWith(':')||/^[A-ZÁÉÍÓÚÜÑ?0-9 .()’'-]+$/.test(m[1])){out.push(['char',m[1].replace(/:$/,'')],['dlg',m[2].replace(/^:\s*/, '')]);continue;}}
+ if(m=l.match(/^\*\*([^*]+)\*\*$/)){out.push([/^V[IÍ]CTIMAS RESTANTES/i.test(m[1])?'trans':/^[A-ZÁÉÍÓÚÜÑ0-9 :.,—–-]+$/.test(m[1])?'scene':'desc',m[1]]);continue;}
+ if(/^(##\s+|(INT|EXT|INT\.?\/EXT|I\/E)\b[.\s])/i.test(l)){out.push(['scene',l.replace(/^##\s+/, '')]);continue;}
+ if(l[0]==='>'){out.push(['trans',l.replace(/^>\s*/, '')]);continue;}
+ if(m=l.match(/^@?([A-ZÁÉÍÓÚÜÑ?][A-ZÁÉÍÓÚÜÑ?0-9 .()’'-]{0,45}):\s*(.+)$/)){out.push(['char',m[1]],['dlg',m[2]]);continue;}
+ if(l[0]==='@'){out.push(['char',l.slice(1)]);dlg=true;continue;}
+ if(/^[A-ZÁÉÍÓÚÜÑ0-9 .—–-]{3,}$/.test(l)){out.push(['scene',l]);continue;}
+ if(l[0]==='*'&&!l.endsWith('*'))l+='*';
+ out.push([dlg?'dlg':'desc',l]);
+ }return {title,out};
 }
 async function reader(aid,eid){
   const all=flat(),i=all.findIndex(e=>e.arc.id==aid&&e.id==eid);if(i<0)return nf();
@@ -53,7 +42,7 @@ async function reader(aid,eid){
   const body=md===null?`<p class="s-desc">No se encontró el archivo <code>${esc(e.file)}</code>. Revisa la ruta en content/episodes.json.</p>`
    :parseScript(md).out.map(([t,x])=>`<div class="s-${t}">${inl(x)}</div>`).join('');
   const ttl=(md&&parseScript(md).title)||etitle(e);
-  document.body.dataset.rt=ls.get('theme','dark');
+  document.body.dataset.rt=ls.get('theme','dark');document.body.classList.add('reading');
   const nav=(x,l)=>x?`<a class="btn alt" href="#/leer/${x.arc.id}/${x.id}">${l}</a>`:'<span></span>';
   app.innerHTML=`<div class="rbar"><a class="btn sm alt" href="#/historia">← Catálogo</a><span class="rt">${esc(e.arc.title)} · Ep. ${i+1} · ${esc(etitle(e))}</span>
   <div class="ctl"><button class="btn sm" id="fm" aria-label="Reducir texto">A−</button><button class="btn sm" id="fp" aria-label="Aumentar texto">A+</button><button class="btn sm" id="th">Claro/Oscuro</button><button class="btn sm" id="fo">Sin distracciones</button></div></div>
@@ -69,16 +58,16 @@ async function reader(aid,eid){
   const key2=ev=>{if(ev.key==='Escape')foc(false)};addEventListener('keydown',key2);
   const p0=ls.get('pos:'+key,0);
   requestAnimationFrame(()=>{if(p0>.01&&p0<.98)scrollTo(0,p0*(document.documentElement.scrollHeight-innerHeight));
-    let t=0;const on=()=>{if(t)return;t=requestAnimationFrame(()=>{t=0;const mx=document.documentElement.scrollHeight-innerHeight,p=mx>0?Math.min(1,scrollY/mx):1;$('#pb').style.width=p*100+'%';ls.set('pos:'+key,p);ls.set('last',key)})};
-    addEventListener('scroll',on,{passive:true});on();cleanup=()=>{removeEventListener('scroll',on);removeEventListener('keydown',key2);document.body.classList.remove('focus');delete document.body.dataset.rt};});
+    let t=0;const on=()=>{if(t)return;t=requestAnimationFrame(()=>{t=0;const mx=document.documentElement.scrollHeight-innerHeight,p=mx>0?Math.min(1,scrollY/mx):1;const bar=$('#pb');if(!bar)return;bar.style.width=p*100+'%';ls.set('pos:'+key,p);ls.set('last',key)})};
+    addEventListener('scroll',on,{passive:true});on();cleanup=()=>{removeEventListener('scroll',on);removeEventListener('keydown',key2);document.body.classList.remove('focus','reading');delete document.body.dataset.rt};});
   document.title=`${etitle(e)} — FLUX`;
 }
 function chars(){
-  return `<div class="wrap page"><h2>Personajes</h2><p class="lead">${esc(SITE.characters.intro)}</p><div class="grid" style="margin-top:28px">`+SITE.characters.list.map(c=>`<article class="panel"><div class="art">${c.image?`<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy">`:'[Ilustración pendiente]'}</div>
+  return `<div class="wrap page"><div class="eyebrow">ARCHIVO DE CIUDADANOS / 02</div><h2>Personajes</h2><p class="lead">${esc(SITE.characters.intro)}</p><div class="grid" style="margin-top:28px">`+SITE.characters.list.map(c=>`<article class="panel"><div class="art">${c.image?`<img src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy">`:'[Ilustración pendiente]'}</div>
   <h3>${c.placeholder?ph(c.name):esc(c.name)}</h3>${c.role?`<p class="ph">${esc(c.role)}</p>`:''}<p>${c.placeholder?ph(c.bio):inl(c.bio)}</p></article>`).join('')+`</div></div>`;
 }
 function universe(){
-  return `<div class="wrap page"><h2>Universo</h2><p class="lead">${esc(SITE.universe.intro)}</p><div class="grid" style="margin-top:28px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">`+SITE.universe.sections.map(s=>`<section class="panel"><h3>${esc(s.title)}</h3><p>${s.placeholder?ph(s.text):inl(s.text)}</p></section>`).join('')+`</div></div>`;
+  return `<div class="wrap page"><div class="eyebrow">ARCHIVO INSTITUCIONAL / 03</div><h2>Universo</h2><p class="lead">${esc(SITE.universe.intro)}</p><div class="grid" style="margin-top:28px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">`+SITE.universe.sections.map(s=>`<section class="panel"><h3>${esc(s.title)}</h3><p>${s.placeholder?ph(s.text):inl(s.text)}</p></section>`).join('')+`</div></div>`;
 }
 function md2html(md){
   const L=md.replace(/\r/g,'').split('\n');let h='',i=0,pa=[],m;
@@ -120,8 +109,8 @@ async function biblia(id){
 }
 function community(){
   const c=SITE.community;
-  return `<div class="wrap page"><h2>Comunidad</h2><p class="lead">${esc(c.intro)}</p><div class="grid" style="margin-top:28px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
-  <section class="panel"><h3>Discord oficial</h3><p>Opcional. Puedes leer todo FLUX sin entrar al servidor.</p>${link(c.discord,'Unirme al Discord')}</section>
+  return `<div class="wrap page"><div class="eyebrow">COMUNICACIONES / 04</div><h2>Comunidad</h2><p class="lead">${esc(c.intro)}</p><div class="grid" style="margin-top:28px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
+  <section class="panel"><h3>Discord oficial</h3><p>Opcional. Puedes leer todo FLUX sin entrar al servidor.</p>${link(c.discord,'Unirse a Discord')}</section>
   <section class="panel"><h3>Redes sociales</h3><p style="display:flex;gap:8px;flex-wrap:wrap">${c.socials.map(s=>link(s.url,s.name,'btn alt sm')).join('')}</p></section>
   <section class="panel"><h3>Colaborar</h3><p>${c.collab_placeholder?ph(c.collab):inl(c.collab)}</p></section></div></div>`;
 }
@@ -133,15 +122,15 @@ const nf=()=>{app.innerHTML=`<div class="wrap page"><h2>Página no encontrada</h
 const titles={'':'FLUX — Historia original de SPARTAC',historia:'Historia',personajes:'Personajes',universo:'Universo',biblia:'La Biblia del Flujo',comunidad:'Comunidad',sobre:'Sobre el proyecto'};
 async function route(){
   if(cleanup){cleanup();cleanup=null}
-  const [r='',a,b]=location.hash.replace(/^#\/?/,'').split('/');
-  $$('#nav a').forEach(x=>x.classList.toggle('on',x.dataset.r===r||(r=='leer'&&x.dataset.r=='historia')));
+  let [r='',a,b]=location.hash.replace(/^#\/?/,'').split('/');if(r==='episodios')r='historia';
+  $$('#nav a').forEach(x=>{const active=x.dataset.r===r||(r==='leer'&&x.dataset.r==='historia');x.classList.toggle('on',active);if(active)x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')});
   $('#nav').classList.remove('open');$('.menu').setAttribute('aria-expanded','false');
   document.title=(titles[r]&&r?titles[r]+' — FLUX':titles['']);
   window.scrollTo(0,0);
   if(r=='leer')return reader(a,b);
   if(r=='biblia')return biblia(a);
   const pg={'':home,historia:story,personajes:chars,universo:universe,comunidad:community,sobre:about}[r];
-  pg?app.innerHTML=pg():nf();app.focus({preventScroll:true});
+  pg?app.innerHTML=pg():nf();app.focus({preventScroll:true});window.scrollTo(0,0);
 }
 $('.menu').onclick=e=>{const o=$('#nav').classList.toggle('open');e.target.setAttribute('aria-expanded',o)};
 (async()=>{try{[SITE,EPS,BIB]=await Promise.all([load('content/site.json',1),load('content/episodes.json',1),load('content/biblia/index.json',1)]);

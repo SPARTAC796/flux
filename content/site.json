@@ -1,95 +1,101 @@
 {
   "home": {
-    "synopsis": "Derlan Simus es un joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan por completo su comprensión. Ocurre en Elementalia, la civilización que sostiene la estabilidad del universo mediante el Flujo."
+    "synopsis": "Derlan Simus es un joven sarcástico e impulsivo que termina involucrado en acontecimientos que superan por completo su comprensión. Ocurre en Archeon, la civilización que sostiene la estabilidad del universo mediante el Flujo."
   },
-"characters": {
-  "intro": "Conoce a los personajes que forman parte del universo de FLUX.",
-  "list": [
-    {
-      "name": "Derlan Simus",
-      "role": "Protagonista · Renegado",
-      "image": "DerlanS.png",
-      "bio": "Un joven sarcástico, impulsivo y despreocupado que parece encontrar una oportunidad para bromear incluso en las situaciones menos apropiadas. A diferencia de muchos habitantes de Elementalia, Derlan no siente un particular interés por el equilibrio universal ni por las responsabilidades que la sociedad le impone. Su vida da un giro inesperado tras un accidente laboral que lo involucra en acontecimientos que superan completamente su comprensión."
-    },
-    {
-      "name": "Korain",
-      "role": "Elemental de Fuego",
-      "image": "Korain.png",
-      "bio": "Una joven Elemental de personalidad extrovertida, atrevida y desenvuelta. A pesar de pertenecer a uno de los sectores más privilegiados e importantes de Elementalia, Korain parece disfrutar de una vida alejada de las formalidades y expectativas asociadas a su condición. Su actitud relajada contrasta con las enormes responsabilidades que recaen sobre los Elementales."
-    },
-    {
-      "name": "Mr. Loop",
-      "role": "Misterioso investigador",
-      "image": "Mr_Loop.png",
-      "bio": "Un excéntrico individuo que oculta su rostro detrás de una peculiar máscara bicolor. Posee una personalidad teatral, impredecible y considerablemente extravagante, acompañada de una particular fascinación por la literatura y el teatro. Sus métodos poco convencionales y su peculiar sentido del humor dificultan distinguir cuándo está hablando en serio. Parece poseer conocimientos sobre Elementalia que escapan a la comprensión de sus habitantes."
-    },
-    {
-      "name": "Little Lancelot",
-      "role": "Criatura de origen desconocido",
-      "image": "Little_Lancelot.png",
-      "bio": "Una pequeña y peculiar criatura de apariencia mineral que levita constantemente y porta una diminuta espada de madera. Alegre, adorable y aparentemente inofensivo, Little Lancelot recuerda más a un juguete que a un ser vivo. Poco se conoce acerca de su verdadera naturaleza, su procedencia o las capacidades que esconde detrás de su encantadora apariencia."
-    },
-    {
-      "name": "Little Lancelot",
-      "role": "Forma de caballero",
-      "image": "Little_Lancelot_caballero.png",
-      "bio": "Una imponente transformación de Little Lancelot que contrasta radicalmente con su pequeña apariencia habitual. Adopta la figura de un caballero cubierto por una enorme armadura de aspecto mineral, acompañado de una montura de características similares. Las circunstancias de esta transformación y el verdadero alcance de sus capacidades permanecen envueltos en misterio."
-    },
-    {
-      "name" : "Gunther",
-      "role" : "Cazador",
-      "image": "Gunther.png",
-      "bio" : "Gunther es un mercenario de Elementalia caracterizado por su personalidad despreocupada, provocadora y desafiante. A diferencia de la mayoría de los productores de Flujo, posee la capacidad de expulsar esta sustancia directamente en su estado condensado, sin necesidad de convertirla en Fúlmina. Su particular estilo de combate se basa en el uso de contenedores especializados que permiten al Flujo adoptar distintas formas, aprovechando sus propiedades físicas y manteniéndolo aislado del Campo de Energía Latente. De actitud irreverente y enigmática, Gunther mantiene su pasado y sus verdaderas motivaciones bajo un velo de misterio."
-    }
-  ]
-},
-"universe": {
-  "intro": "Adéntrate en el universo de FLUX. Descubre una civilización cuya existencia está estrechamente ligada a la estabilidad del cosmos, sus avances científicos, su organización social y la sustancia sobre la cual se ha construido su historia.",
-  "sections": [
-    {
-      "title": "Elementalia",
-      "text": "Elementalia es una civilización altamente desarrollada cuya principal responsabilidad consiste en preservar la estabilidad del universo mediante la producción, refinamiento y distribución del Flujo. A lo largo de su extensa historia, sus habitantes han construido enormes complejos industriales, ciudades de dimensiones colosales y una infraestructura energética que se extiende mucho más allá de su propio planeta. Su desarrollo científico y tecnológico le ha permitido abastecer regiones extremadamente distantes del cosmos. Gran parte de su economía, organización política y estructura social gira alrededor de esta responsabilidad. Sin embargo, detrás de sus impresionantes avances tecnológicos existe una sociedad con diferencias económicas, conflictos de intereses y una compleja administración burocrática."
-    },
-    {
-      "title": "El Flujo",
-      "text": "El Flujo es una sustancia de origen biológico capaz de almacenar cantidades extraordinarias de energía. Constituye el recurso más importante de Elementalia y el fundamento de prácticamente toda su infraestructura energética. A diferencia de una fuente de energía convencional, el Flujo posee propiedades físicas excepcionales que permiten su almacenamiento, refinamiento y aprovechamiento a gran escala. Una vez procesado, puede utilizarse para suministrar energía a estrellas, contribuir a la estabilidad de sistemas planetarios y alimentar la tecnología de Elementalia. Su producción depende de organismos capaces de generarlo naturalmente, lo que convierte a dichas criaturas en elementos indispensables para el funcionamiento de la civilización."
-    },
-    {
-      "title": "Sociedad",
-      "text": "La sociedad de Elementalia se encuentra organizada en cuatro grandes grupos: Elementales, Aprendices, Recipientes y Renegados. Estas categorías influyen en las oportunidades laborales, las responsabilidades y la posición social de sus habitantes. Los Elementales ocupan un lugar especialmente importante debido a su capacidad de producir Flujo. Los Renegados, por su parte, carecen de producción interna de esta sustancia y desempeñan distintos trabajos dentro de la civilización. Aunque todos los habitantes contribuyen directa o indirectamente al equilibrio universal, las condiciones laborales y económicas pueden variar considerablemente entre individuos. La contribución al mantenimiento del cosmos constituye uno de los principales ideales promovidos por las instituciones de Elementalia."
-    },
-    {
-      "title": "Tecnología",
-      "text": "La tecnología de Elementalia es el resultado de un prolongado desarrollo científico e industrial. Sus instalaciones cuentan con complejos sistemas de recolección, transformación, refinamiento y distribución energética. Entre sus tecnologías más representativas se encuentran los Anillos de Flujo, enormes conductos circulares en cuyo interior la sustancia es acelerada para incrementar su contenido energético. Elementalia también posee sistemas de transporte, dispositivos electrónicos, interfaces holográficas y maquinaria especializada en el procesamiento del Flujo. Buena parte de estos avances está orientada tanto a satisfacer las necesidades de sus habitantes como a garantizar el abastecimiento energético de las regiones del universo bajo su administración."
-    },
-    {
-      "title": "Historia",
-      "text": "La historia de Elementalia está marcada por un acontecimiento conocido como el Sacrificio Primigenio, a partir del cual comenzó a desarrollarse la civilización que conocemos en la actualidad. Durante sus primeras etapas, los Elementales aprovechaban el Flujo mediante procedimientos rudimentarios y únicamente podían abastecer una porción extremadamente pequeña del universo. Con el paso del tiempo, numerosas generaciones de investigadores desarrollaron métodos más eficientes para comprender, almacenar, refinar y aprovechar esta sustancia. Estos descubrimientos permitieron una expansión industrial sin precedentes y dieron origen a la infraestructura cosmológica contemporánea. La historia científica de Elementalia se encuentra documentada en numerosas investigaciones, algunas de las cuales forman parte del compendio conocido como La Biblia del Flujo."
-    },
-    {
-      "title": "Los Elementales",
-      "text": "Los Elementales son seres cuya existencia desempeña un papel fundamental dentro del funcionamiento de Elementalia. Poseen la capacidad biológica de producir Flujo, una sustancia que circula por su organismo mediante estructuras conocidas como vasos de Flujo. Se distinguen por sus particulares características físicas y se clasifican en cuatro grupos asociados al fuego, el agua, la tierra y el aire. Debido a la importancia de su producción energética, las instalaciones industriales procuran garantizar su bienestar durante las jornadas laborales. Para ello existen trabajadores denominados Auxiliares Elementales, encargados del mantenimiento de sus áreas de trabajo y de atender sus necesidades. Se estima que un Elemental sometido a condiciones de estrés puede experimentar una reducción aproximada del 35 % en su expulsión de Fúlmina."
-    },
-    {
-      "title": "La Fúlmina",
-      "text": "La Fúlmina es la forma gaseosa mediante la cual los Elementales expulsan habitualmente el Flujo contenido en sus organismos. Se manifiesta como una nube densa cuya manipulación resulta considerablemente más complicada que la del Flujo en estado líquido. Debido a su inestabilidad y a las dificultades que presenta para su aprovechamiento energético, las instalaciones industriales disponen de sistemas especializados para recolectarla y transformarla nuevamente en Flujo. Algunos individuos poseen características genéticas o han desarrollado habilidades mediante entrenamiento que les permiten expulsar directamente la sustancia en su estado líquido, sin necesidad de recurrir a la Fúlmina."
-    },
-    {
-      "title": "Los distritos",
-      "text": "Elementalia se encuentra dividida en diferentes distritos que presentan características arquitectónicas, sociales y culturales particulares. Entre ellos se encuentra el Distrito Estrato, caracterizado por sus enormes estructuras de piedra, formas geométricas, conductos metálicos y zonas urbanas subterráneas. También existen otros distritos, como Chispa y Gota. A pesar de formar parte de una misma civilización, las distintas regiones presentan diferencias en sus condiciones de vida, actividades económicas y espacios de convivencia. Sus calles albergan establecimientos comerciales, zonas residenciales, instalaciones industriales y lugares de entretenimiento que permiten conocer una faceta de Elementalia alejada de sus grandes fábricas."
-    },
+  "characters": {
+    "intro": "Conoce a los personajes que forman parte del universo de FLUX.",
+    "list": [
       {
-        "title": "La administración elemental",
-        "text": "La organización política de Elementalia se encuentra centralizada bajo una administración común, cuya máxima autoridad corresponde a la Junta Elemental. Esta institución está integrada por representantes de los cuatro grupos elementales y se encarga de supervisar el funcionamiento de la civilización, gestionar sus recursos y garantizar el cumplimiento de sus responsabilidades. La administración debe coordinar una infraestructura de dimensiones extraordinarias, establecer regulaciones laborales y mantener el suministro energético de las regiones bajo su responsabilidad. La magnitud de estas obligaciones ha dado lugar a un complejo sistema burocrático que interviene en numerosos aspectos de la vida cotidiana de sus habitantes."
+        "name": "Derlan Simus",
+        "role": "Protagonista · Renegado",
+        "image": "DerlanS.png",
+        "bio": "Un joven sarcástico, impulsivo y despreocupado que parece encontrar una oportunidad para bromear incluso en las situaciones menos apropiadas. A diferencia de muchos habitantes de Archeon, Derlan no siente un particular interés por el equilibrio universal ni por las responsabilidades que la sociedad le impone. Su vida da un giro inesperado tras un accidente laboral que lo involucra en acontecimientos que superan completamente su comprensión."
+      },
+      {
+        "name": "Korain",
+        "role": "Elemental de Fuego",
+        "image": "Korain.png",
+        "bio": "Una joven Elemental de personalidad extrovertida, atrevida y desenvuelta. A pesar de pertenecer a uno de los sectores más privilegiados e importantes de Archeon, Korain parece disfrutar de una vida alejada de las formalidades y expectativas asociadas a su condición. Su actitud relajada contrasta con las enormes responsabilidades que recaen sobre los Elementales."
+      },
+      {
+        "name": "Mr. Loop",
+        "role": "Misterioso investigador",
+        "image": "Mr_Loop.png",
+        "bio": "Un excéntrico individuo que oculta su rostro detrás de una peculiar máscara bicolor. Posee una personalidad teatral, impredecible y considerablemente extravagante, acompañada de una particular fascinación por la literatura y el teatro. Sus métodos poco convencionales y su peculiar sentido del humor dificultan distinguir cuándo está hablando en serio. Parece poseer conocimientos sobre Archeon que escapan a la comprensión de sus habitantes."
+      },
+      {
+        "name": "Little Lancelot",
+        "role": "Criatura de origen desconocido",
+        "image": "Little_Lancelot.png",
+        "bio": "Una pequeña y peculiar criatura de apariencia mineral que levita constantemente y porta una diminuta espada de madera. Alegre, adorable y aparentemente inofensivo, Little Lancelot recuerda más a un juguete que a un ser vivo. Poco se conoce acerca de su verdadera naturaleza, su procedencia o las capacidades que esconde detrás de su encantadora apariencia."
+      },
+      {
+        "name": "Little Lancelot",
+        "role": "Forma de caballero",
+        "image": "Little_Lancelot_caballero.png",
+        "bio": "Una imponente transformación de Little Lancelot que contrasta radicalmente con su pequeña apariencia habitual. Adopta la figura de un caballero cubierto por una enorme armadura de aspecto mineral, acompañado de una montura de características similares. Las circunstancias de esta transformación y el verdadero alcance de sus capacidades permanecen envueltos en misterio."
+      },
+      {
+        "name": "Gunther",
+        "role": "Cazador",
+        "image": "Gunther.png",
+        "bio": "Gunther es un mercenario de Archeon caracterizado por su personalidad despreocupada, provocadora y desafiante. A diferencia de la mayoría de los productores de Flujo, posee la capacidad de expulsar esta sustancia directamente en su estado condensado, sin necesidad de convertirla en Fúlmina. Su particular estilo de combate se basa en el uso de contenedores especializados que permiten al Flujo adoptar distintas formas, aprovechando sus propiedades físicas y manteniéndolo aislado del Campo de Energía Latente. De actitud irreverente y enigmática, Gunther mantiene su pasado y sus verdaderas motivaciones bajo un velo de misterio."
       }
     ]
-  }, 
+  },
+  "universe": {
+    "intro": "Adéntrate en el universo de FLUX. Descubre una civilización cuya existencia está estrechamente ligada a la estabilidad del cosmos, sus avances científicos, su organización social y la sustancia sobre la cual se ha construido su historia.",
+    "sections": [
+      {
+        "title": "Archeon",
+        "text": "Archeon es una civilización altamente desarrollada cuya principal responsabilidad consiste en preservar la estabilidad del universo mediante la producción, refinamiento y distribución del Flujo. A lo largo de su extensa historia, sus habitantes han construido enormes complejos industriales, ciudades de dimensiones colosales y una infraestructura energética que se extiende mucho más allá de su propio planeta. Su desarrollo científico y tecnológico le ha permitido abastecer regiones extremadamente distantes del cosmos. Gran parte de su economía, organización política y estructura social gira alrededor de esta responsabilidad. Sin embargo, detrás de sus impresionantes avances tecnológicos existe una sociedad con diferencias económicas, conflictos de intereses y una compleja administración burocrática."
+      },
+      {
+        "title": "El Flujo",
+        "text": "El Flujo es una sustancia de origen biológico capaz de almacenar cantidades extraordinarias de energía. Constituye el recurso más importante de Archeon y el fundamento de prácticamente toda su infraestructura energética. A diferencia de una fuente de energía convencional, el Flujo posee propiedades físicas excepcionales que permiten su almacenamiento, refinamiento y aprovechamiento a gran escala. Una vez procesado, puede utilizarse para suministrar energía a estrellas, contribuir a la estabilidad de sistemas planetarios y alimentar la tecnología de Archeon. Su producción depende de organismos capaces de generarlo naturalmente, lo que convierte a dichas criaturas en elementos indispensables para el funcionamiento de la civilización."
+      },
+      {
+        "title": "Sociedad",
+        "text": "La sociedad de Archeon se encuentra organizada en cuatro grandes grupos: Elementales, Aprendices, Recipientes y Renegados. Estas categorías influyen en las oportunidades laborales, las responsabilidades y la posición social de sus habitantes. Los Elementales ocupan un lugar especialmente importante debido a su capacidad de producir Flujo. Los Renegados, por su parte, carecen de producción interna de esta sustancia y desempeñan distintos trabajos dentro de la civilización. Aunque todos los habitantes contribuyen directa o indirectamente al equilibrio universal, las condiciones laborales y económicas pueden variar considerablemente entre individuos. La contribución al mantenimiento del cosmos constituye uno de los principales ideales promovidos por las instituciones de Archeon."
+      },
+      {
+        "title": "Tecnología",
+        "text": "La tecnología de Archeon es el resultado de un prolongado desarrollo científico e industrial. Sus instalaciones cuentan con complejos sistemas de recolección, transformación, refinamiento y distribución energética. Entre sus tecnologías más representativas se encuentran los Anillos de Flujo, enormes conductos circulares en cuyo interior la sustancia es acelerada para incrementar su contenido energético. Archeon también posee sistemas de transporte, dispositivos electrónicos, interfaces holográficas y maquinaria especializada en el procesamiento del Flujo. Buena parte de estos avances está orientada tanto a satisfacer las necesidades de sus habitantes como a garantizar el abastecimiento energético de las regiones del universo bajo su administración."
+      },
+      {
+        "title": "Historia",
+        "text": "La historia de Archeon está marcada por un acontecimiento conocido como el Sacrificio Primigenio, a partir del cual comenzó a desarrollarse la civilización que conocemos en la actualidad. Durante sus primeras etapas, los Elementales aprovechaban el Flujo mediante procedimientos rudimentarios y únicamente podían abastecer una porción extremadamente pequeña del universo. Con el paso del tiempo, numerosas generaciones de investigadores desarrollaron métodos más eficientes para comprender, almacenar, refinar y aprovechar esta sustancia. Estos descubrimientos permitieron una expansión industrial sin precedentes y dieron origen a la infraestructura cosmológica contemporánea. La historia científica de Archeon se encuentra documentada en numerosas investigaciones, algunas de las cuales forman parte del compendio conocido como La Biblia del Flujo."
+      },
+      {
+        "title": "Los Elementales",
+        "text": "Los Elementales son seres cuya existencia desempeña un papel fundamental dentro del funcionamiento de Archeon. Poseen la capacidad biológica de producir Flujo, una sustancia que circula por su organismo mediante estructuras conocidas como vasos de Flujo. Se distinguen por sus particulares características físicas y se clasifican en cuatro grupos asociados al fuego, el agua, la tierra y el aire. Debido a la importancia de su producción energética, las instalaciones industriales procuran garantizar su bienestar durante las jornadas laborales. Para ello existen trabajadores denominados Auxiliares Elementales, encargados del mantenimiento de sus áreas de trabajo y de atender sus necesidades. Se estima que un Elemental sometido a condiciones de estrés puede experimentar una reducción aproximada del 35 % en su expulsión de Fúlmina."
+      },
+      {
+        "title": "La Fúlmina",
+        "text": "La Fúlmina es la forma gaseosa mediante la cual los Elementales expulsan habitualmente el Flujo contenido en sus organismos. Se manifiesta como una nube densa cuya manipulación resulta considerablemente más complicada que la del Flujo en estado líquido. Debido a su inestabilidad y a las dificultades que presenta para su aprovechamiento energético, las instalaciones industriales disponen de sistemas especializados para recolectarla y transformarla nuevamente en Flujo. Algunos individuos poseen características genéticas o han desarrollado habilidades mediante entrenamiento que les permiten expulsar directamente la sustancia en su estado líquido, sin necesidad de recurrir a la Fúlmina."
+      },
+      {
+        "title": "Los distritos",
+        "text": "Archeon se encuentra dividida en diferentes distritos que presentan características arquitectónicas, sociales y culturales particulares. Entre ellos se encuentra el Distrito Estrato, caracterizado por sus enormes estructuras de piedra, formas geométricas, conductos metálicos y zonas urbanas subterráneas. También existen otros distritos, como Chispa y Gota. A pesar de formar parte de una misma civilización, las distintas regiones presentan diferencias en sus condiciones de vida, actividades económicas y espacios de convivencia. Sus calles albergan establecimientos comerciales, zonas residenciales, instalaciones industriales y lugares de entretenimiento que permiten conocer una faceta de Archeon alejada de sus grandes fábricas."
+      },
+      {
+        "title": "La administración elemental",
+        "text": "La organización política de Archeon se encuentra centralizada bajo una administración común, cuya máxima autoridad corresponde a la Junta Elemental. Esta institución está integrada por representantes de los cuatro grupos elementales y se encarga de supervisar el funcionamiento de la civilización, gestionar sus recursos y garantizar el cumplimiento de sus responsabilidades. La administración debe coordinar una infraestructura de dimensiones extraordinarias, establecer regulaciones laborales y mantener el suministro energético de las regiones bajo su responsabilidad. La magnitud de estas obligaciones ha dado lugar a un complejo sistema burocrático que interviene en numerosos aspectos de la vida cotidiana de sus habitantes."
+      }
+    ]
+  },
+  "community": {
+    "intro": "FLUX es una obra de acceso gratuito. No necesitas registrarte ni unirte a ningún servidor para disfrutar de la historia. Si deseas conversar, compartir teorías o conocer a otros lectores, puedes formar parte de nuestra comunidad oficial.",
+    "discord": "https://discord.gg/zEcZZ3ACHV",
+    "socials": [],
+    "collab": "Actualmente buscamos colaboradores voluntarios en distintas áreas: ilustración, animación, escritura de guiones, actuación de voz y composición musical. Si estás interesado en contribuir al proyecto, puedes unirte al servidor oficial de Discord para conocer el proceso de postulación.",
+    "collab_placeholder": false
+  },
   "about": {
     "sections": [
       {
         "title": "El autor",
-        "text": "FLUX es una obra original creada y escrita por SPARTAC, un escritor independiente apasionado por la creación de historias, personajes y universos ficticios. El proyecto nace del interés por combinar la ciencia ficción, la fantasía, la comedia y la crítica social dentro de un universo con identidad propia. Actualmente, su autor se encuentra desarrollando tanto la historia principal como los fundamentos científicos, históricos y sociales de Elementalia.",
-        
+        "text": "FLUX es una obra original creada y escrita por SPARTAC, un escritor independiente apasionado por la creación de historias, personajes y universos ficticios. El proyecto nace del interés por combinar la ciencia ficción, la fantasía, la comedia y la crítica social dentro de un universo con identidad propia. Actualmente, su autor se encuentra desarrollando tanto la historia principal como los fundamentos científicos, históricos y sociales de Archeon.",
         "placeholder": false
       },
       {
@@ -99,7 +105,7 @@
       },
       {
         "title": "Estado actual",
-        "text": "FLUX se encuentra actualmente en desarrollo y publicación de su primer arco, Elementary Lessons. La historia está escrita en formato de guion, originalmente concebido para una futura adaptación animada. Paralelamente, se está desarrollando La Biblia del Flujo, un compendio de investigaciones científicas ficticias que busca explicar los fundamentos físicos, biológicos y tecnológicos del universo de Elementalia. Tanto la historia como el contenido de esta página serán ampliados conforme avance el proyecto.",
+        "text": "FLUX se encuentra actualmente en desarrollo y publicación de su primer arco, Elementary Lessons. La historia está escrita en formato de guion, originalmente concebido para una futura adaptación animada. Paralelamente, se está desarrollando La Biblia del Flujo, un compendio de investigaciones científicas ficticias que busca explicar los fundamentos físicos, biológicos y tecnológicos del universo de Archeon. Tanto la historia como el contenido de esta página serán ampliados conforme avance el proyecto.",
         "placeholder": false
       },
       {
