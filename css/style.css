@@ -89,3 +89,7 @@ html{scroll-behavior:auto}main{min-height:70vh;outline:none}.wrap{max-width:1280
 .rbar{top:auto}
 /* Inicio: directorio de destinos, no secciones completas. */
 .directory{padding-top:36px;padding-bottom:48px}.directory .section-head{margin-bottom:18px}.directory-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}.directory-links a{color:var(--tx);text-decoration:none;display:grid;grid-template-columns:28px minmax(0,1fr) 20px;align-items:center;gap:12px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 14px;background:var(--bg2)}.directory-links a:hover{background:var(--bg);color:var(--amber)}.directory-no{font:12px var(--mono);color:var(--amber)}.directory-links strong,.directory-links small{display:block}.directory-links strong{font-size:1.06rem;line-height:1.3}.directory-links small{font-size:.76rem;color:var(--steel);margin-top:4px}.directory-links .arrow{font-size:1.1rem}@media(max-width:900px){.directory-links{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.directory-links{grid-template-columns:1fr}.directory{padding-top:26px;padding-bottom:32px}}
+
+.doc .archive-note{margin:0 0 2.8em;padding:1.5em 1.6em;background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:.92em;line-height:1.85;color:var(--tx)}
+.archive-note p{margin:0 0 1em}.archive-note p:last-child{margin-bottom:0}
+@media(max-width:700px){.doc .archive-note{padding:1.15em 1em;margin-bottom:2em}}

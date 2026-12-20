@@ -20,6 +20,9 @@ function home(){
 function story(){return `<div class="wrap page"><div class="eyebrow">ARCHIVO NARRATIVO / 01</div><h2>Episodios</h2>${EPS.arcs.map(a=>`<section class="catalog"><h3>${esc(a.title)}</h3><p class="lead">${esc(a.synopsis||'')}</p>${episodeList(a)}</section>`).join('')}</div>`;}
 const UP='A-ZÁÉÍÓÚÜÑ';
 function parseScript(md){
+ const noteMatch=md.match(/<!-- archive-note:start -->([\s\S]*?)<!-- archive-note:end -->/);
+ const note=noteMatch?noteMatch[1].trim().split(/\r?\n\s*\r?\n/):[];
+ if(noteMatch)md=md.replace(noteMatch[0],'');
  const L=md.replace(/<!--[^]*?-->/g,'').replace(/\r/g,'').split('\n'),out=[];let title='',dlg=false,m;
  for(const raw of L){let l=raw.trim().replace(/\\\*/g,'*').replace(/&#x20;|&nbsp;/g,' ').replace(/\\$/,'').trim();if(!l){dlg=false;continue;}
  if(/^#\s+FLUX$/i.test(l)||/^\*\*FLUX\*\*$/i.test(l)||/^\*\*ARCO\s+\d/i.test(l))continue;
@@ -34,7 +37,7 @@ function parseScript(md){
  if(/^[A-ZÁÉÍÓÚÜÑ0-9 .—–-]{3,}$/.test(l)){out.push(['scene',l]);continue;}
  if(l[0]==='*'&&!l.endsWith('*'))l+='*';
  out.push([dlg?'dlg':'desc',l]);
- }return {title,out};
+ }return {title,out,note};
 }
 async function reader(aid,eid){
   const all=flat(),i=all.findIndex(e=>e.arc.id==aid&&e.id==eid);if(i<0)return nf();
@@ -42,12 +45,14 @@ async function reader(aid,eid){
   const body=md===null?`<p class="s-desc">No se encontró el archivo <code>${esc(e.file)}</code>. Revisa la ruta en content/episodes.json.</p>`
    :parseScript(md).out.map(([t,x])=>`<div class="s-${t}">${inl(x)}</div>`).join('');
   const ttl=(md&&parseScript(md).title)||etitle(e);
+  const note=md===null?[]:parseScript(md).note;
+  const noteHtml=note.length?`<aside class="archive-note">${note.map(p=>`<p>${esc(p)}</p>`).join('')}</aside>`:'';
   document.body.dataset.rt=ls.get('theme','dark');document.body.classList.add('reading');
   const nav=(x,l)=>x?`<a class="btn alt" href="#/leer/${x.arc.id}/${x.id}">${l}</a>`:'<span></span>';
   app.innerHTML=`<div class="rbar"><a class="btn sm alt" href="#/historia">← Catálogo</a><span class="rt">${esc(e.arc.title)} · Ep. ${i+1} · ${esc(etitle(e))}</span>
   <div class="ctl"><button class="btn sm" id="fm" aria-label="Reducir texto">A−</button><button class="btn sm" id="fp" aria-label="Aumentar texto">A+</button><button class="btn sm" id="th">Claro/Oscuro</button><button class="btn sm" id="fo">Sin distracciones</button></div></div>
   <div class="prog" role="progressbar" aria-label="Progreso de lectura"><i id="pb"></i></div>
-  <article class="doc" style="--fs:${ls.get('fs',18)}px"><h1>${esc(ttl)}</h1>${body}</article>
+  <article class="doc" style="--fs:${ls.get('fs',18)}px"><h1>${esc(ttl)}</h1>${noteHtml}${body}</article>
   <nav class="pn">${nav(all[i-1],'← Episodio anterior')}${nav(all[i+1],'Episodio siguiente →')}</nav>`;
   const doc=$('.doc');
   $('#fm').onclick=()=>fs(-2);$('#fp').onclick=()=>fs(2);
